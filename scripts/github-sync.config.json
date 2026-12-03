@@ -1,0 +1,33 @@
+{
+  "username": "h3th-IV",
+  "excludeRepos": [
+    "portF",
+    "portFolio",
+    "alx-higher_level_programming",
+    "simple_shell",
+    "zero_day",
+    "fix_jim",
+    "1stTS",
+    "clipBoard",
+    "text",
+    "H",
+    "DSA",
+    "pyDSA",
+    "Gotest",
+    "mySQL",
+    "post",
+    "taskManager",
+    "gistPost",
+    "mysticMerch",
+    "climateer"
+  ],
+  "curatedRepoNames": [
+    "anville",
+    "anville-web",
+    "STM",
+    "port-skaner",
+    "Alumni",
+    "mackerel",
+    "chat-be"
+  ]
+}

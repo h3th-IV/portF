@@ -81,8 +81,8 @@ const jsonLd = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
-      <body className="min-h-dvh">
+    <html lang="en" suppressHydrationWarning>
+      <body className="min-h-dvh" suppressHydrationWarning>
         <script
           type="application/ld+json"
           // Static, author-controlled data; safe to inline.

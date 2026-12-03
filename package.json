@@ -12,7 +12,9 @@
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "check": "npm run typecheck && npm run lint"
+    "check": "npm run typecheck && npm run lint",
+    "sync:github": "node scripts/sync-github-projects.mjs",
+    "sync:previews": "node scripts/capture-previews.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.542.0",

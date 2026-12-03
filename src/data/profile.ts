@@ -4,7 +4,7 @@ export const profile: Profile = {
   name: "Samuel Busayo Bonu",
   shortName: "Samuel Bonu",
   aliases: ["Samuel", "Busayo", "Bash"],
-  handle: "h3th-iv",
+  handle: "h3th-IV",
   role: "Backend, security & systems engineer",
   location: "Lagos, Nigeria",
   email: "samuelbonux10@gmail.com",
@@ -13,7 +13,7 @@ export const profile: Profile = {
   cvUrl: "/Samuel_Bonu_CV.pdf",
   avatar: "/avatar.png",
   status: "open to interesting problems",
-  github: "https://github.com/h3th-iv",
+  github: "https://github.com/h3th-IV",
   linkedin: "https://www.linkedin.com/in/samuel-bonu-371726202",
   headline: "I build backends that stay up, lock them down, and occasionally solder things that don't.",
   intro: [

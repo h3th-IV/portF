@@ -1,4 +1,4 @@
-import { GraduationCap } from "lucide-react";
+import { ArrowUpRight, GraduationCap } from "lucide-react";
 import { education, experience } from "@/data/experience";
 import { formatDuration, formatMonth, formatPeriod } from "@/lib/format";
 import { SectionHeading } from "./SectionHeading";
@@ -65,6 +65,23 @@ export function Experience() {
                     </li>
                   ))}
                 </ul>
+
+                {job.links && job.links.length > 0 ? (
+                  <div className="mt-4 flex flex-wrap gap-3 font-mono text-xs">
+                    {job.links.map((l) => (
+                      <a
+                        key={l.href}
+                        href={l.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 text-fg hover:text-signal"
+                      >
+                        {l.label}
+                        <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
+                      </a>
+                    ))}
+                  </div>
+                ) : null}
               </li>
             );
           })}

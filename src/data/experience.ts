@@ -69,6 +69,7 @@ export const experience: Experience[] = [
       },
     ],
     stack: ["Go", "Concurrency", "PostgreSQL", "Data protection"],
+    links: [{ label: "Numero HR (demo)", href: "https://kua-hr-go-website.vercel.app/ng" }],
   },
   {
     id: "swiftwings",
@@ -94,6 +95,7 @@ export const experience: Experience[] = [
       },
     ],
     stack: ["Go", "Node.js", "TypeScript", "gRPC", "HTTP/3", "PostGIS", "Kafka", "ELK", "Kubernetes"],
+    links: [{ label: "SwiftWings", href: "https://swiftwingsjet.com/" }],
   },
   {
     id: "phliptech",

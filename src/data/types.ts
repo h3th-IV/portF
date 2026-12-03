@@ -58,6 +58,8 @@ export type Experience = {
   summary: string;
   highlights: Highlight[];
   stack: string[];
+  /** Public demos or product sites — useful when most of your work is backend-only. */
+  links?: LinkItem[];
 };
 
 export type Education = {
@@ -83,6 +85,9 @@ export type Project = {
   summary: string;
   stack: string[];
   links?: LinkItem[];
+  /** Path under /public for a card or case-study hero preview. */
+  preview?: string;
+  previewAlt?: string;
 };
 
 export type SkillGroup = {
